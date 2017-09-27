@@ -1,1 +1,1 @@
-asdfasd
+This is the go-redis wiki page
